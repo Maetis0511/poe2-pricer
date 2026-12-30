@@ -21,7 +21,11 @@ jeu est au premier plan. Désinstallation : Paramètres de Windows, Applications
 Clic sur l'icône près de l'horloge : raccourci, ligue, lancement avec Windows, mises à jour, quitter.
 
 Cadre vert : item reconnu. Cadre orange : à vérifier, ou à choisir dans la liste
-(Ancient Runes à icône identique). Équipement, maps et cases vides ne sont pas pricés.
+(Ancient Runes à icône identique). Équipement non unique, maps et cases vides ne sont pas pricés.
+
+Uniques : reconnus à leur image, dans l'inventaire et les onglets normaux du coffre. Le prix est celui
+de poe.ninja, sans tenir compte des stats ni de la corruption de ton exemplaire. Une flèche ▾ après le
+nom : il existe une version Runeforged ou Runemastered, clic sur la ligne pour changer.
 
 ## Page des runes d'expédition
 
@@ -44,7 +48,8 @@ Un seul total est gardé, quels que soient la ligue et le personnage.
 
 - Page des runes : jeu en anglais, et langue anglaise ou latine installée dans Windows (lecture de texte de Windows).
 - Réglé pour 1920×1080. Autres résolutions : quantités à vérifier.
-- Onglets « quad » et items non carrés (Starlit Ore, Head of the King) non gérés.
+- Onglets « quad » et quelques items non carrés (Starlit Ore, Head of the King) non gérés.
+- Uniques portés par le personnage non gérés.
 - L'outil lit l'écran seulement : aucune lecture mémoire, aucune touche ni clic envoyés au jeu.
 
 ## Crédits
