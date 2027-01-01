@@ -49,7 +49,7 @@ Un seul total est gardé, quels que soient la ligue et le personnage.
 ## Limites
 
 - Page des runes : jeu en anglais, et langue anglaise ou latine installée dans Windows (lecture de texte de Windows).
-- Réglé pour 1920×1080. Autres résolutions : quantités à vérifier.
+- Testé en 1920×1080 et 2560×1440. Les lectures incertaines sont en orange « à vérifier ».
 - Onglets « quad » et quelques items non carrés (Starlit Ore, Head of the King) non gérés.
 - Uniques portés par le personnage non gérés.
 - L'outil lit l'écran seulement : aucune lecture mémoire, aucune touche ni clic envoyés au jeu.
