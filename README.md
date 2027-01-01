@@ -42,6 +42,8 @@ Barre affichée à côté de l'or quand l'inventaire est ouvert.
 - Orange avec « ? » : un gain n'a pas pu être lu. Ouvrir le Genesis Tree recale le compteur.
 - Saisie à la main : clic sur l'icône près de l'horloge, puis « Hiveblood ».
 
+La barre ne s'affiche pas : mettre le jeu en « Fenêtré sans bordure » (Options, Graphismes).
+
 Un seul total est gardé, quels que soient la ligue et le personnage.
 
 ## Limites
